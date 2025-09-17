@@ -1,0 +1,134 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef1f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 550px;
+    text-align: center;
+}
+
+h1 {
+    color: #1a73e8;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input[type="text"], input[type="number"], input[type="date"], select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+.dicas {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+.dicas ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 5px 0 0 0;
+}
+
+.dicas li {
+    display: inline-block;
+    background-color: #e9ecef;
+    border-radius: 4px;
+    padding: 3px 8px;
+    margin: 2px;
+    font-size: 0.85em;
+}
+
+button {
+    background-color: #1a73e8;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #1558b3;
+}
+
+.resultado {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #f0f4f9;
+    border-radius: 8px;
+    text-align: left;
+    min-height: 150px; /* Para evitar que a página "pule" */
+}
+
+.resultado h2 {
+    margin-top: 0;
+    color: #1a73e8;
+    font-size: 1.5em;
+}
+
+.resultado p {
+    margin: 10px 0;
+}
+
+.resultado strong {
+    color: #000;
+}
+
+.resultado .total {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #000;
+}
+
+#imagemDestinoContainer {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#imagemDestino {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
