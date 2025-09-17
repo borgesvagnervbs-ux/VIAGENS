@@ -23,7 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const imagensPorDestino = {
         'paris': 'https://picsum.photos/800/300',
         'tokyo': 'https://picsum.photos/800/300',
-        'nova york': 'https://picsum.photos/800/300',
         'roma': 'https://picsum.photos/800/300'
     };
 
@@ -33,11 +32,22 @@ document.addEventListener('DOMContentLoaded', () => {
         const dataIda = dataIdaInput.value;
         const dataVolta = dataVoltaInput.value;
         const pessoas = parseInt(numeroPessoasInput.value);
+        
+        // Converte as datas para objetos Date para comparação
+        const dataIdaObj = new Date(dataIda);
+        const dataVoltaObj = new Date(dataVolta);
 
+        // --- Adição da validação ---
         if (!destino || !dataIda || !dataVolta || pessoas <= 0) {
             alert('Por favor, preencha todos os campos e insira valores válidos.');
             return;
         }
+
+        if (dataVoltaObj < dataIdaObj) {
+            alert('A data de volta não pode ser anterior à data de ida. Por favor, corrija.');
+            return;
+        }
+        // -------------------------
 
         // Simulação da busca
         mensagemEspera.textContent = 'Buscando os valores mais baratos... Isso pode levar alguns segundos.';
@@ -60,8 +70,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Cálculo dos dias de viagem
             const umDia = 24 * 60 * 60 * 1000; // milissegundos em um dia
-            const dataIdaObj = new Date(dataIda);
-            const dataVoltaObj = new Date(dataVolta);
             const diasViagem = Math.round(Math.abs((dataVoltaObj - dataIdaObj) / umDia));
 
             // Valores base de simulação (podem ser alterados)
